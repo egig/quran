@@ -101,3 +101,8 @@ BASE_PATH=/quran/ npx vite preview   # http://localhost:4173/quran/
   mirror; PDF reading with pdfjs-dist (Apache-2.0).
 - Indonesian translation adapted from Terjemahan Al-Qur'an Kemenag RI (2019).
 - Font: Plus Jakarta Sans (SIL Open Font License).
+
+## License
+
+The source code is MIT (see `LICENSE`). The Qur'an artwork and the
+translation keep their own terms, listed above and in `LICENSE`.
